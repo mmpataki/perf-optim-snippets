@@ -3,8 +3,8 @@ perf: all
 	perf stat ./with_object
 
 debug: perf
-	objdump --disassemble=main ./with_pointer
-	objdump --disassemble=main ./with_object
+	objdump --disassemble=bench ./with_pointer
+	objdump --disassemble=bench ./with_object
 
 all: with_pointer with_object
 
