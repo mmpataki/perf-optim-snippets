@@ -1,3 +1,5 @@
+```bash
+$ make debug
 gcc -c -O3 with_pointer.c
 gcc -o with_pointer -DWITH_POINTER with_pointer.o common.c
 gcc -c -O3 with_object.c
@@ -93,3 +95,4 @@ Disassembly of section .text:
     116a:	c3                   	ret
 
 Disassembly of section .fini:
+```
